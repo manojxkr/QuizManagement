@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=IBM+Plex+Mono:wght@500&display=swap');
+
+:root {
+  --ink-900: #142235;
+  --ink-700: #2f3f54;
+  --paper: #f9f7f2;
+  --paper-soft: #ffffffcc;
+  --line: #d8d9cf;
+  --brand: #de4f2a;
+  --brand-dark: #b8381b;
+  --ok: #1f8a4c;
+  --warn: #a44d1f;
+  --mono: 'IBM Plex Mono', monospace;
+  --sans: 'Sora', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--sans);
+  color: var(--ink-900);
+  background:
+    radial-gradient(circle at 15% 10%, #f4cab7 0 22%, transparent 23%),
+    radial-gradient(circle at 90% 22%, #d8ebdf 0 20%, transparent 21%),
+    linear-gradient(120deg, #f5e9d8 0%, #f2f7f4 48%, #eef4fc 100%);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* small tweaks for active pill */
+.code-pill.active {
+  background: linear-gradient(90deg, #fff3f0, #ffe9e0);
+  border-color: var(--brand);
+}

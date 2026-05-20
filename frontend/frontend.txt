@@ -1,0 +1,44 @@
+Quiz Frontend
+
+Type: React app built with Vite
+Main entry: src/main.jsx
+
+Tech stack
+- React 19
+- React Router DOM
+- Vite
+- ESLint
+
+What it does
+- Register and log in users
+- Store JWT in browser localStorage
+- Create quizzes
+- Load quiz questions by quiz id
+- Submit answers and view the score
+
+How to run
+1. Open the frontend folder.
+2. Install dependencies.
+3. Start the Vite dev server.
+
+Commands
+- npm install
+- npm run dev
+
+Build command
+- npm run build
+
+Backend integration
+- The app talks to the Spring Boot backend through Vite proxy rules.
+- Proxied paths: /api, /quiz, /questions
+- Target backend: http://localhost:8080
+
+Optional environment override
+- VITE_API_BASE=http://localhost:8080
+
+Key folders
+- src/api: backend API calls
+- src/components/auth: login and registration UI
+- src/components/quiz: quiz dashboard, create quiz, attempt quiz
+- src/components/common: shared UI pieces
+- src/utils/jwt.js: JWT decoding helper
